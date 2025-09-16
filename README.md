@@ -13,7 +13,7 @@ This is my 3D model for a tiny propeller, designed to slap onto a mini motor and
 ### Example setup
 Here's my actual setup (excuse the cable mess):
 
-![Mini-fan cooling my Pi 4](not-yet)
+![Mini-fan cooling my Pi 4](https://hc-cdn.hel1.your-objectstorage.com/s/v3/7abbf1efa3578edbf7569776bce3a2119b983032_img_9156.png)
 
 ### Known Bugs / Quirks
 - The propeller hole is sized for a 2mm shaft. If your motor is chunkier, grab a drill or scale the model.
